@@ -14,4 +14,4 @@ BangNavigator is packed with a variety of features which are documented in this 
 - **[Speech Input](Kagi-Tools)**: Supports voice commands for hands-free operation and accessibility.
 - **[PDF processing](Kagi-Tools)**: Open and directly summarize/prompt PDF documents.
 - **[Chat Archive](Chat-Archive)**: Easily archive conversations with the Kagi assistant on your device and search through them locally
-- **[Bang Repository](Bangs)**: Automatically synchronizes all official Kagi Bangs from the official Repository and makes them available through a 
+- **[Bang Repository](Bangs)**: Automatically synchronizes all official Kagi Bangs from the official Repository and makes them available through a convenient interface.
